@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Calculadora Simples</title>
+    <style>
+        .calc-body { width: 200px; padding: 10px; border: 1px solid #ccc; }
+        .display { width: 100%; height: 30px; text-align: right; margin-bottom: 10px; }
+        .buttons { display: grid; grid-template-columns: repeat(4, 1fr); gap: 5px; }
+        button { padding: 10px; }
+    </style>
+</head>
+<body>
+    <div class="calc-body">
+        <input type="text" class="display" id="display" disabled>
+        <div class="buttons">
+            <button>7</button><button>8</button><button>9</button><button>/</button>
+            <button>4</button><button>5</button><button>6</button><button>*</button>
+            <button>1</button><button>2</button><button>3</button><button>-</button>
+            <button>0</button><button>.</button><button>=</button><button>+</button>
+            <button style="grid-column: span 4;">Limpar</button>
+        </div>
+    </div>
+</body>
+</html>
